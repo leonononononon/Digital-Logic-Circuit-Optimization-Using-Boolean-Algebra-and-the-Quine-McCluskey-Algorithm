@@ -1,0 +1,56 @@
+{
+  "python": "3.12.16",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpus": 9,
+  "memory": "10206448 kB",
+  "random_instances": 240,
+  "structured_instances": 12,
+  "exhaustive_3var_cases": 256,
+  "example": {
+    "on": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      14
+    ],
+    "primes": [
+      "--10",
+      "-0-0",
+      "-00-",
+      "0-01",
+      "01-1",
+      "011-"
+    ],
+    "solutions": {
+      "Canonical SOP": [
+        "0000",
+        "0001",
+        "0010",
+        "0101",
+        "0110",
+        "0111",
+        "1000",
+        "1001",
+        "1010",
+        "1110"
+      ],
+      "QM exact": [
+        "--10",
+        "-00-",
+        "01-1"
+      ],
+      "QM greedy": [
+        "--10",
+        "-00-",
+        "01-1"
+      ]
+    }
+  }
+}
