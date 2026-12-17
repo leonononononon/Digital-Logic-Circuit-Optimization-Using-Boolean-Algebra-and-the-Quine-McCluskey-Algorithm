@@ -1,0 +1,2 @@
+# Digital-Logic-Circuit-Optimization-Using-Boolean-Algebra-and-the-Quine-McCluskey-Algorithm
+This project applies discrete mathematics and the Quine–McCluskey algorithm to digital logic optimization, comparing Canonical SOP, Exact, and Greedy methods. Python generated 756 outputs, verified by truth tables. The Exact Method reduced average estimated gate counts by up to 83.23%, while the Greedy Method was computationally faster.
